@@ -7,41 +7,47 @@ It uses **OpenCV** for edge detection, **NumPy** for matrix operations, and **Pi
 
 ## Features
 
-- Detects and crops a document automatically from a photo
-- Supports **manual corner selection** if detection fails
-- Compatible with both **A4** and **custom page ratios**
-- Generates clean, perspective-corrected PDFs
-- Works fully offline — no cloud services required
+- ✅ Automatic document detection and cropping
+- ✅ Perspective correction (flat “scanned” look)
+- ✅ Manual corner selection fallback if auto-detect fails
+- ✅ Works with **A4** and custom ratios
+- ✅ Offline only — no cloud, no data leaves your machine
+- ✅ Windows / macOS / Linux
 
 ---
 
 ## Requirements
 
 - Python 3.8 or newer
-- Works on Windows, macOS, and Linux
+- Dependencies listed in `requirements.txt`
 
 ---
 
 ## Setup Instructions
 
-### 1. Clone or copy the project
+### 1. Clone the repository
 
 ```bash
-cd C:\workspace\
-git clone <your-repo-url> PDFScanner
-cd PDFScanner
+git clone https://github.com/hemantramphul/pdfscanner.git
+cd pdfscanner
 ```
 
-Or simply copy all files into a folder named `PDFScanner`.
+Or simply copy all files into a folder named `pdfscanner`.
 
 ---
 
 ### 2. Create and activate a virtual environment
 
+#### Windows
 ```bash
 python -m venv .venv
-.\.venv\Scripts\activate     # On Windows
-# source .venv/bin/activate  # On macOS/Linux
+.\.venv\Scripts\activate
+```
+
+#### macOS / Linux
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
 ---
@@ -60,7 +66,7 @@ pip install opencv-python pillow numpy
 
 ---
 
-### 4. Run the scanner
+### 4. Usage
 
 To process an image and save it as a PDF:
 
